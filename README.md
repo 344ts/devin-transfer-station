@@ -8,7 +8,6 @@ windsurf接入中转站 · windsurf自定义api · windsurf自定义模型 · de
 [![GitHub](https://img.shields.io/badge/GitHub-devin--transfer--station-181717?logo=github)](https://github.com/344ts/devin-transfer-station)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011-0078D6)]()
 [![Tech](https://img.shields.io/badge/stack-Go%20%2B%20Wails%20%2B%20Vue-00ADD8)]()
-[![QQ群](https://img.shields.io/badge/QQ群-237146828-EB1923)]()
 
 一款 Windows 桌面工具，让 Devin（Windsurf 系）编辑器无缝接入你自己的中转站与任意 OpenAI 兼容服务。
 DeepSeek、Claude、GPT 聚合中转、自建网关、企业内网出口，均可即配即用，还支持自定义模型与模型路由。
@@ -20,7 +19,9 @@ DeepSeek、Claude、GPT 聚合中转、自建网关、企业内网出口，均�
 
 ## 下载地址
 
-QQ群文件：237146828
+群：127348657
+
+点击链接加入群聊【甲破5群】：https://qm.qq.com/q/GCUlF1UT62
 
 或者右侧 [Releases](https://github.com/344ts/devin-transfer-station/releases) 下载
 
